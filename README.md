@@ -58,7 +58,7 @@ Start from one of eight designs, in light or dark. Then change what you like: co
 - **Opens what you have.** Bring in a Word document, chapters and footnotes included.
 - **Leaves when you want.** Export to Word or PDF at any time.
 
-MindQuill goes online only when you press *Check for updates*. It sends nothing about you or your writing.
+MindQuill goes online only when you press *Check for updates* or *Update*. It sends nothing about you or your writing.
 
 ## Install it
 
@@ -81,7 +81,7 @@ With the .zip: unpack it, then open `MindQuill.exe`. If your PC has Smart App Co
 
 It runs on both Apple silicon and Intel Macs.
 
-**To update**, press *Check for updates* in Settings, download the new version and install it over the old one. Your projects stay where they are.
+**To update**, press *Check for updates* in Settings. On Windows, MindQuill then downloads the new version, installs it and opens again. On a Mac (or with the .zip), download the new version and put it in place of the old one. Your projects stay where they are.
 
 ## Something not right?
 
