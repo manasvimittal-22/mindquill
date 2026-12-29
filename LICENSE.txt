@@ -1,0 +1,27 @@
+MindQuill licence
+
+Copyright (c) 2026 MindQuill. All rights reserved.
+
+You may:
+  - install and use MindQuill for free, on as many computers as you like,
+    for private, school and paid work;
+  - give other people the link to the official download page.
+
+What you write is yours. MindQuill claims no rights over your projects,
+documents, pictures or anything else you make with it.
+
+You may not:
+  - sell, rent or sublicense MindQuill;
+  - publish changed copies of it, or present it as your own;
+  - put its files on another site without written permission.
+
+These limits cover only MindQuill's own code, name, icon and design. They do
+not limit any right that the licence of a part made by others gives you,
+including the right to change that part. Those parts and their licences are
+in THIRD-PARTY-NOTICES.txt.
+
+MindQuill is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and non-infringement. In no event are its authors liable
+for any claim, damages or other liability, including lost data, arising from
+MindQuill or its use. Keep copies of work that matters to you.
