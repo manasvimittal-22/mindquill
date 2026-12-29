@@ -83,7 +83,7 @@ It runs on both Apple silicon and Intel Macs.
 
 ## Something not right?
 
-[Tell us here](https://github.com/manasvimittal-22/mindquill/issues). Say which version you have (it's in Settings) and what you were doing. This is an early version, so reports really do shape the next one.
+[Tell us here](https://github.com/manasvimittal-22/mindquill/issues). Say which version you have (it's in Settings) and what you were doing. Reports really do shape the next version.
 
 ## Licence
 
