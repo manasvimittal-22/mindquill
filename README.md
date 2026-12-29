@@ -27,6 +27,8 @@ It works for novels, and just as well for a thesis.
 
 What you see is what prints: real pages, headers, footnotes, tables, pictures, and a table of contents that is never out of date. Citations come in APA, MLA, Chicago, Harvard and IEEE.
 
+Common typing slips are put right as you go, and English grammar is checked on your own computer. Nothing you write is sent anywhere.
+
 The notes for the part you're writing sit beside the page. Move on, and they fold away.
 
 ## Think on a wall
